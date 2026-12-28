@@ -8,8 +8,6 @@
 
 这是一个以阿波罗 11 号任务为主题的土星五号 AS-506 三维建模工程。模型面向航天爱好者、Blender 用户和三维建模爱好者，包含运载火箭外观、分段结构以及座舱内景（IVA）。
 
-本仓库仅提供 Blender 模型，**不包括可直接安装的坎巴拉太空计划（KSP）MOD**。
-
 ### 下载
 
 - [直接下载 Saturn_V_AS506_IVA_25.blend（42.4 MB）](https://github.com/NatSel-IV/Saturn-V-AS506-3D-Model/releases/download/iva-25/Saturn_V_AS506_IVA_25.blend)
@@ -20,8 +18,6 @@
 ## English
 
 A high-detail 3D model of the Saturn V AS-506 launch vehicle featured in the Apollo 11 mission. The Blender project includes the exterior, stage structures, and IVA interiors for spaceflight enthusiasts and 3D artists.
-
-This repository publishes the Blender project only; it is **not an installable KSP mod**.
 
 ### Download
 
